@@ -22,8 +22,8 @@ export default function SiteHeader() {
           <Image
             src="/images/gilutongmama-logo.svg"
             alt=""
-            width={190}
-            height={68}
+            width={1819}
+            height={672}
             priority
             className="header-logo"
           />
