@@ -85,6 +85,12 @@ a:focus-visible {
   flex-shrink: 0;
 }
 
+.header-logo {
+  width: 190px;
+  height: 68px;
+  object-fit: contain;
+}
+
 .brand-mark {
   display: grid;
   width: 38px;
@@ -1083,6 +1089,11 @@ a:focus-visible {
 
   .header-inner {
     height: 72px;
+  }
+
+  .header-logo {
+    width: 150px;
+    height: 58px;
   }
 
   .desktop-nav,

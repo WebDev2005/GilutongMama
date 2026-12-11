@@ -230,7 +230,7 @@ export default function Home() {
               <span className="eyebrow">A story from our kitchen</span>
               <h2>Food tastes better when it feels like <em>home.</em></h2>
               <p>
-                The name GilutongMama is inspired by the Filipino expression "Lutong Mama," which means "Cooked by Mom.", a family-inspired Filipino food business rooted in the meals we
+                The name GilutongMama is inspired by the Filipino expression &quot;Lutong Mama,&quot; which means &quot;Cooked by Mom.&quot;, a family-inspired Filipino food business rooted in the meals we
                 love to share. We believe the best dishes bring back memories, invite everyone to
                 the table, and make an ordinary day feel a little more special.
               </p>

@@ -1,8 +1,9 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
-import { Heart, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 const links = [
   { label: "Home", href: "/#home" },
@@ -18,8 +19,14 @@ export default function SiteHeader() {
     <header className="site-header">
       <div className="header-inner section-wrap">
         <Link className="brand" href="/#home" aria-label="GilutongMama home" onClick={() => setIsOpen(false)}>
-          <span className="brand-mark" aria-hidden="true"><Heart size={17} fill="currentColor" /></span>
-          <span className="brand-word">Gilutong<span>Mama</span><small>LUTONG BAHAY, LASANG PAMILYA</small></span>
+          <Image
+            src="/images/gilutongmama-logo.svg"
+            alt=""
+            width={190}
+            height={68}
+            priority
+            className="header-logo"
+          />
         </Link>
         <nav className="desktop-nav" aria-label="Main navigation">
           {links.map((link) => <Link href={link.href} key={link.label}>{link.label}</Link>)}
